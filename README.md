@@ -2,21 +2,17 @@
 
 A Journey to the West adventure for Android that teaches maths, English, Hungarian and Chinese. Play as Sun Wukong, the Monkey King, and solve puzzles to fill up his energy.
 
-## [Download version 17](https://github.com/BCHAILI/math-blaster/raw/main/maths-blaster.apk)
+## [Download version 43](https://github.com/BCHAILI/math-blaster/raw/main/maths-blaster.apk)
 
-58 MB, for Android phones. The game's Update button opens this page.
+102 MB, for Android phones.
 
-## New in version 17
+## New since version 17
 
-- The White Dragon Prince is now a real dragon warrior, with two new dragon skins
-
-## New in version 16
-
-- Ten weapons, each with its own move
-- Skins to collect for every hero
-- Broken pictures to stick together
-- Your mission and progress on the pause screen
-- Guanyin and the Buddha join the story
+- 50 stages on ten islands, twelve bosses and 72 skins
+- Finger writing, finisher moves and an ending
+- Four kinds of graphics, and music
+- A first lesson, a daily goal and review rounds
+- Clearer voices, with a new one for Chinese
 
 ## How to install it
 
@@ -27,11 +23,13 @@ A Journey to the West adventure for Android that teaches maths, English, Hungari
 
 Play Protect may warn you, because the game isn't from the Play Store. If it does, choose **More details**, then **Install anyway**.
 
-The game has no ads, no accounts and no internet connection.
+The game has no ads, no accounts and no internet connection. It asks for the microphone only so a grown-up can record a letter for the ending, and the recording stays on the phone.
 
 ## Credits
 
 - Lettering: Baloo 2 and ZCOOL KuaiLe (SIL Open Font License)
 - Word pictures: Google's Noto Emoji (SIL Open Font License)
-- Voices, made by computer: Kokoro (Apache 2.0) and Supertonic 3
+- Stroke order of the Chinese characters: hanzi-writer-data / Make Me a Hanzi, from fonts by Arphic Technology (Arphic Public License)
+- Voices, made by computer: Kokoro (Apache 2.0) for English, Qwen3-TTS (Apache 2.0) for Chinese, and OmniVoice by k2-fsa (CC BY-NC) for Hungarian
+- Music: made for this game
 - Made with the [Godot Engine](https://godotengine.org/license)
