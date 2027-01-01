@@ -6,6 +6,13 @@ A Journey to the West adventure for Android that teaches maths, English, Hungari
 
 102 MB, for Android phones.
 
+![The main menu, with Sun Wukong on Flower Fruit Mountain](pictures/menu.jpg)
+
+| | |
+|---|---|
+| ![Find the word that matches the picture](pictures/words.jpg) | ![Find the right shape to open the gate](pictures/shapes.jpg) |
+| ![A chain of sums to answer by writing](pictures/sums.jpg) | ![Tracing a Chinese character, stroke by stroke](pictures/writing.jpg) |
+
 ## New since version 17
 
 - 50 stages on ten islands, twelve bosses and 72 skins
