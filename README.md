@@ -2,9 +2,9 @@
 
 A Journey to the West adventure for Android that teaches maths, English, Hungarian and Chinese. Play as Sun Wukong, the Monkey King, and solve puzzles to fill up his energy.
 
-## [Download version 46](https://github.com/BCHAILI/math-blaster/raw/main/maths-blaster.apk)
+## [Download version 47](https://github.com/BCHAILI/math-blaster/raw/main/maths-blaster.apk)
 
-102 MB, for Android phones.
+103 MB, for Android phones.
 
 ![The main menu, with Sun Wukong on Flower Fruit Mountain](pictures/menu.jpg)
 
@@ -19,7 +19,8 @@ A Journey to the West adventure for Android that teaches maths, English, Hungari
 - Finger writing, finisher moves and an ending
 - Four kinds of graphics, and music
 - A first lesson, a daily goal and review rounds
-- Clearer voices, with a new one for Chinese
+- Clearer voices, with new ones for Chinese and Hungarian
+- Chinese in the order of the Year 1 school books: 690 characters in 74 lessons
 - Corrections to spelling, voices and two small bugs
 - From version 45, the game's **Update** button gets new versions by itself, without this page
 
@@ -39,6 +40,6 @@ The game has no ads and no accounts. It only goes online when you open its Updat
 - Lettering: Baloo 2 and ZCOOL KuaiLe (SIL Open Font License)
 - Word pictures: Google's Noto Emoji (SIL Open Font License)
 - Stroke order of the Chinese characters: hanzi-writer-data / Make Me a Hanzi, from fonts by Arphic Technology (Arphic Public License)
-- Voices, made by computer: Kokoro (Apache 2.0) for English, Qwen3-TTS (Apache 2.0) for Chinese, and OmniVoice by k2-fsa (CC BY-NC) for Hungarian
+- Voices, made by computer: Kokoro (Apache 2.0) for English, Qwen3-TTS (Apache 2.0) for Chinese, and Supertonic 3 (OpenRAIL-M) for Hungarian
 - Music: made for this game
 - Made with the [Godot Engine](https://godotengine.org/license)
