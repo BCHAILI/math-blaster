@@ -2,9 +2,9 @@
 
 A Journey to the West adventure for Android that teaches math, English, Hungarian and Chinese. Play as Sun Wukong, the Monkey King, and solve puzzles to fill up his energy.
 
-## [Download version 51](https://github.com/BCHAILI/math-blaster/raw/main/maths-blaster.apk)
+## [Download version 52](https://github.com/BCHAILI/math-blaster/raw/main/maths-blaster.apk)
 
-105 MB, for Android phones.
+107 MB, for Android phones.
 
 ![The main menu, with Sun Wukong on Flower Fruit Mountain](pictures/menu.jpg)
 
@@ -17,7 +17,7 @@ A Journey to the West adventure for Android that teaches math, English, Hungaria
 
 - 50 stages on ten islands, twelve bosses and 72 skins
 - Finger writing, that accepts many ways to write an "a", finisher moves and an ending
-- Heroes, skins and weapons in 3D
+- Heroes, skins, weapons, enemies and bosses in 3D
 - Five kinds of graphics, and music
 - Real light and shadow, grass that bends, crates that break and enemies that fly off
 - A first lesson, a daily goal and review rounds
